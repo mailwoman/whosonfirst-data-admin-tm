@@ -9,6 +9,18 @@
     "geom:bbox":"59.94729,41.69545,59.94729,41.69545",
     "geom:latitude":41.69545,
     "geom:longitude":59.94729,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Akoey",
+    "gn:country_code":"TM",
+    "gn:dem":85,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233920,
+    "gn:latitude":41.69545,
+    "gn:longitude":59.94729,
+    "gn:modification_date":"2021-05-13",
+    "gn:name":"Ak\u00f6\u00fd",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678931 (Tashauz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233920: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233920"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059636,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Ak\u00f6\u00fd",
     "wof:parent_id":85678931,
     "wof:placetype":"locality",

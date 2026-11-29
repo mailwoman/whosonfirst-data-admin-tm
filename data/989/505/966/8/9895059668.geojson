@@ -9,6 +9,18 @@
     "geom:bbox":"64.5319,38.29338,64.5319,38.29338",
     "geom:latitude":38.29338,
     "geom:longitude":64.5319,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Danajy",
+    "gn:country_code":"TM",
+    "gn:dem":222,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233952,
+    "gn:latitude":38.29338,
+    "gn:longitude":64.5319,
+    "gn:modification_date":"2021-05-13",
+    "gn:name":"D\u00e4najy",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678937 (Chardzhou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233952: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233952"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059668,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"D\u00e4najy",
     "wof:parent_id":85678937,
     "wof:placetype":"locality",

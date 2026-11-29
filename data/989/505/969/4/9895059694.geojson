@@ -9,6 +9,18 @@
     "geom:bbox":"62.08401,38.06426,62.08401,38.06426",
     "geom:latitude":38.06426,
     "geom:longitude":62.08401,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Takyrbay",
+    "gn:country_code":"TM",
+    "gn:dem":205,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233980,
+    "gn:latitude":38.06426,
+    "gn:longitude":62.08401,
+    "gn:modification_date":"2021-05-13",
+    "gn:name":"Takyrba\u00fd",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678941 (Mary), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233980: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233980"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059694,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Takyrba\u00fd",
     "wof:parent_id":85678941,
     "wof:placetype":"locality",

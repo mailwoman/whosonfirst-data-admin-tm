@@ -9,6 +9,18 @@
     "geom:bbox":"64.36135,38.29571,64.36135,38.29571",
     "geom:latitude":38.29571,
     "geom:longitude":64.36135,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Berkarar zaman",
+    "gn:country_code":"TM",
+    "gn:dem":231,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13562566,
+    "gn:latitude":38.29571,
+    "gn:longitude":64.36135,
+    "gn:modification_date":"2026-01-20",
+    "gn:name":"Berkarar zaman",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678937 (Chardzhou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13562566: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13562566"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059735,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Berkarar zaman",
     "wof:parent_id":85678937,
     "wof:placetype":"locality",

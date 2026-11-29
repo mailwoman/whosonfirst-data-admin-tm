@@ -9,7 +9,19 @@
     "geom:bbox":"53.12608,40.04222,53.12608,40.04222",
     "geom:latitude":40.04222,
     "geom:longitude":53.12608,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Akdas",
+    "gn:country_code":"TM",
+    "gn:dem":136,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12226652,
+    "gn:latitude":40.04222,
+    "gn:longitude":53.12608,
+    "gn:modification_date":"2026-01-11",
+    "gn:name":"Akda\u015f",
     "gn:population":6750,
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85678923 (Balkan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12226652: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12226652"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895059568,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Akda\u015f",
     "wof:parent_id":85678923,
     "wof:placetype":"locality",

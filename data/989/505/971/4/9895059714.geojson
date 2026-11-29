@@ -9,6 +9,18 @@
     "geom:bbox":"59.50763,37.43736,59.50763,37.43736",
     "geom:latitude":37.43736,
     "geom:longitude":59.50763,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Bagtly zamana",
+    "gn:country_code":"TM",
+    "gn:dem":263,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13562164,
+    "gn:latitude":37.43736,
+    "gn:longitude":59.50763,
+    "gn:modification_date":"2026-06-10",
+    "gn:name":"Bagtly zamana",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678925 (Ahal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13562164: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13562164"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059714,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Bagtly zamana",
     "wof:parent_id":85678925,
     "wof:placetype":"locality",

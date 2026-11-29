@@ -9,6 +9,18 @@
     "geom:bbox":"58.55094,39.69154,58.55094,39.69154",
     "geom:latitude":39.69154,
     "geom:longitude":58.55094,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Uzynajy",
+    "gn:country_code":"TM",
+    "gn:dem":87,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12226673,
+    "gn:latitude":39.69154,
+    "gn:longitude":58.55094,
+    "gn:modification_date":"2021-04-17",
+    "gn:name":"Uzynajy",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678925 (Ahal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12226673: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12226673"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059587,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Uzynajy",
     "wof:parent_id":85678925,
     "wof:placetype":"locality",

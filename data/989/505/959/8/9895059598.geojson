@@ -9,6 +9,18 @@
     "geom:bbox":"55.31214,39.15166,55.31214,39.15166",
     "geom:latitude":39.15166,
     "geom:longitude":55.31214,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Oboy",
+    "gn:country_code":"TM",
+    "gn:dem":143,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12226684,
+    "gn:latitude":39.15166,
+    "gn:longitude":55.31214,
+    "gn:modification_date":"2026-01-06",
+    "gn:name":"Obo\u00fd",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678923 (Balkan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12226684: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12226684"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059598,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Obo\u00fd",
     "wof:parent_id":85678923,
     "wof:placetype":"locality",

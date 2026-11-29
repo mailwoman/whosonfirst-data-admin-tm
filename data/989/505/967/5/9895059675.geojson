@@ -9,6 +9,18 @@
     "geom:bbox":"66.13391,37.73859,66.13391,37.73859",
     "geom:latitude":37.73859,
     "geom:longitude":66.13391,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Hojasulluk",
+    "gn:country_code":"TM",
+    "gn:dem":367,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233959,
+    "gn:latitude":37.73859,
+    "gn:longitude":66.13391,
+    "gn:modification_date":"2021-05-13",
+    "gn:name":"Hoja\u015fulluk",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678937 (Chardzhou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233959: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233959"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059675,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Hoja\u015fulluk",
     "wof:parent_id":85678937,
     "wof:placetype":"locality",

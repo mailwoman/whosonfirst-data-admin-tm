@@ -9,6 +9,18 @@
     "geom:bbox":"61.3698,35.92498,61.3698,35.92498",
     "geom:latitude":35.92498,
     "geom:longitude":61.3698,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Jumajyk",
+    "gn:country_code":"TM",
+    "gn:dem":485,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233970,
+    "gn:latitude":35.92498,
+    "gn:longitude":61.3698,
+    "gn:modification_date":"2021-05-13",
+    "gn:name":"Jumajyk",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678925 (Ahal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233970: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233970"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059686,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Jumajyk",
     "wof:parent_id":85678925,
     "wof:placetype":"locality",

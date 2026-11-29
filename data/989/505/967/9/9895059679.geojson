@@ -9,7 +9,19 @@
     "geom:bbox":"62.47731,36.84757,62.47731,36.84757",
     "geom:latitude":36.84757,
     "geom:longitude":62.47731,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Garakoel",
+    "gn:country_code":"TM",
+    "gn:dem":284,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233963,
+    "gn:latitude":36.84757,
+    "gn:longitude":62.47731,
+    "gn:modification_date":"2026-03-01",
+    "gn:name":"Garak\u00f6l",
     "gn:population":2474,
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85678941 (Mary), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233963: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233963"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895059679,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Garak\u00f6l",
     "wof:parent_id":85678941,
     "wof:placetype":"locality",

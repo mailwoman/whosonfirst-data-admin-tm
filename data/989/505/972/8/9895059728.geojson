@@ -9,6 +9,18 @@
     "geom:bbox":"59.73834,41.92545,59.73834,41.92545",
     "geom:latitude":41.92545,
     "geom:longitude":59.73834,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Rejepguly Atayew",
+    "gn:country_code":"TM",
+    "gn:dem":78,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13562370,
+    "gn:latitude":41.92545,
+    "gn:longitude":59.73834,
+    "gn:modification_date":"2026-01-12",
+    "gn:name":"Rejepguly Ata\u00fdew",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678931 (Tashauz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13562370: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13562370"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059728,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Rejepguly Ata\u00fdew",
     "wof:parent_id":85678931,
     "wof:placetype":"locality",

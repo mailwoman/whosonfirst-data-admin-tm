@@ -9,7 +9,19 @@
     "geom:bbox":"65.56839,38.01102,65.56839,38.01102",
     "geom:latitude":38.01102,
     "geom:longitude":65.56839,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Doewletli",
+    "gn:country_code":"TM",
+    "gn:dem":295,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13608018,
+    "gn:latitude":38.01102,
+    "gn:longitude":65.56839,
+    "gn:modification_date":"2026-04-01",
+    "gn:name":"D\u00f6wletli",
     "gn:population":4942,
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85678937 (Chardzhou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13608018: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13608018"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895059743,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"D\u00f6wletli",
     "wof:parent_id":85678937,
     "wof:placetype":"locality",

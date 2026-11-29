@@ -9,7 +9,19 @@
     "geom:bbox":"65.50297,38.15686,65.50297,38.15686",
     "geom:latitude":38.15686,
     "geom:longitude":65.50297,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Tallymerjen",
+    "gn:country_code":"TM",
+    "gn:dem":305,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1218292,
+    "gn:latitude":38.15686,
+    "gn:longitude":65.50297,
+    "gn:modification_date":"2026-03-01",
+    "gn:name":"Tallymerjen",
     "gn:population":3399,
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85678937 (Chardzhou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1218292: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1218292"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895059534,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Tallymerjen",
     "wof:parent_id":85678937,
     "wof:placetype":"locality",

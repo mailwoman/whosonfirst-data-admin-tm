@@ -9,6 +9,18 @@
     "geom:bbox":"64.40108,38.42959,64.40108,38.42959",
     "geom:latitude":38.42959,
     "geom:longitude":64.40108,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Cekic",
+    "gn:country_code":"TM",
+    "gn:dem":216,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233949,
+    "gn:latitude":38.42959,
+    "gn:longitude":64.40108,
+    "gn:modification_date":"2022-07-26",
+    "gn:name":"\u00c7eki\u00e7",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678937 (Chardzhou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233949: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233949"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059665,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"\u00c7eki\u00e7",
     "wof:parent_id":85678937,
     "wof:placetype":"locality",

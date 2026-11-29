@@ -9,6 +9,18 @@
     "geom:bbox":"64.50387,38.21755,64.50387,38.21755",
     "geom:latitude":38.21755,
     "geom:longitude":64.50387,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Mangyslaly",
+    "gn:country_code":"TM",
+    "gn:dem":223,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233951,
+    "gn:latitude":38.21755,
+    "gn:longitude":64.50387,
+    "gn:modification_date":"2021-05-13",
+    "gn:name":"Ma\u0148gy\u015flaly",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678937 (Chardzhou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233951: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233951"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059667,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Ma\u0148gy\u015flaly",
     "wof:parent_id":85678937,
     "wof:placetype":"locality",

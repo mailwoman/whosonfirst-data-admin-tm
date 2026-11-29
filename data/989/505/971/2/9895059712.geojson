@@ -9,6 +9,18 @@
     "geom:bbox":"55.01001,39.40554,55.01001,39.40554",
     "geom:latitude":39.40554,
     "geom:longitude":55.01001,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Arkac",
+    "gn:country_code":"TM",
+    "gn:dem":69,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13562158,
+    "gn:latitude":39.40554,
+    "gn:longitude":55.01001,
+    "gn:modification_date":"2026-01-06",
+    "gn:name":"Arka\u00e7",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678923 (Balkan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13562158: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13562158"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059712,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Arka\u00e7",
     "wof:parent_id":85678923,
     "wof:placetype":"locality",

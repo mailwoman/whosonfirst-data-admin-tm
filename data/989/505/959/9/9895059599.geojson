@@ -9,6 +9,18 @@
     "geom:bbox":"55.81513,39.40619,55.81513,39.40619",
     "geom:latitude":39.40619,
     "geom:longitude":55.81513,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Turkmenistan",
+    "gn:country_code":"TM",
+    "gn:dem":35,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12226685,
+    "gn:latitude":39.40619,
+    "gn:longitude":55.81513,
+    "gn:modification_date":"2026-01-19",
+    "gn:name":"T\u00fcrkmenistan",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678923 (Balkan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12226685: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12226685"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059599,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"T\u00fcrkmenistan",
     "wof:parent_id":85678923,
     "wof:placetype":"locality",
