@@ -9,7 +9,19 @@
     "geom:bbox":"64.74511,38.11031,64.74511,38.11031",
     "geom:latitude":38.11031,
     "geom:longitude":64.74511,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Zynhary",
+    "gn:country_code":"TM",
+    "gn:dem":226,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13645737,
+    "gn:latitude":38.11031,
+    "gn:longitude":64.74511,
+    "gn:modification_date":"2026-06-14",
+    "gn:name":"Zynhary",
     "gn:population":2311,
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85678937 (Chardzhou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13645737: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13645737"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895059745,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Zynhary",
     "wof:parent_id":85678937,
     "wof:placetype":"locality",

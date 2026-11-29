@@ -9,6 +9,18 @@
     "geom:bbox":"63.15273,39.26957,63.15273,39.26957",
     "geom:latitude":39.26957,
     "geom:longitude":63.15273,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Dostluk",
+    "gn:country_code":"TM",
+    "gn:dem":181,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233987,
+    "gn:latitude":39.26957,
+    "gn:longitude":63.15273,
+    "gn:modification_date":"2021-05-13",
+    "gn:name":"Dostluk",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678937 (Chardzhou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233987: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233987"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059700,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Dostluk",
     "wof:parent_id":85678937,
     "wof:placetype":"locality",

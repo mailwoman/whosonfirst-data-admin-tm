@@ -9,7 +9,19 @@
     "geom:bbox":"62.25485,37.31136,62.25485,37.31136",
     "geom:latitude":37.31136,
     "geom:longitude":62.25485,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Laelezar",
+    "gn:country_code":"TM",
+    "gn:dem":235,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13580852,
+    "gn:latitude":37.31136,
+    "gn:longitude":62.25485,
+    "gn:modification_date":"2026-02-11",
+    "gn:name":"L\u00e4lezar",
     "gn:population":1336,
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85678941 (Mary), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13580852: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13580852"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895059740,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"L\u00e4lezar",
     "wof:parent_id":85678941,
     "wof:placetype":"locality",

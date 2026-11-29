@@ -9,6 +9,18 @@
     "geom:bbox":"55.44373,40.11321,55.44373,40.11321",
     "geom:latitude":40.11321,
     "geom:longitude":55.44373,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Garayylgyn",
+    "gn:country_code":"TM",
+    "gn:dem":20,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12226661,
+    "gn:latitude":40.11321,
+    "gn:longitude":55.44373,
+    "gn:modification_date":"2021-04-17",
+    "gn:name":"Gara\u00fdylgyn",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678923 (Balkan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12226661: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12226661"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059575,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Gara\u00fdylgyn",
     "wof:parent_id":85678923,
     "wof:placetype":"locality",

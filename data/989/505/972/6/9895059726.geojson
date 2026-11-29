@@ -9,6 +9,18 @@
     "geom:bbox":"57.99303,38.13935,57.99303,38.13935",
     "geom:latitude":38.13935,
     "geom:longitude":57.99303,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Koepetdagyn yalkymy",
+    "gn:country_code":"TM",
+    "gn:dem":200,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13562366,
+    "gn:latitude":38.13935,
+    "gn:longitude":57.99303,
+    "gn:modification_date":"2026-01-12",
+    "gn:name":"K\u00f6petdagy\u0148 \u00fdalkymy",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678925 (Ahal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13562366: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13562366"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059726,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"K\u00f6petdagy\u0148 \u00fdalkymy",
     "wof:parent_id":85678925,
     "wof:placetype":"locality",

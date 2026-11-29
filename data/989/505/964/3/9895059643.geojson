@@ -9,6 +9,18 @@
     "geom:bbox":"59.95372,39.57896,59.95372,39.57896",
     "geom:latitude":39.57896,
     "geom:longitude":59.95372,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Akmolla",
+    "gn:country_code":"TM",
+    "gn:dem":108,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233927,
+    "gn:latitude":39.57896,
+    "gn:longitude":59.95372,
+    "gn:modification_date":"2021-05-13",
+    "gn:name":"Akmolla",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678925 (Ahal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233927: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233927"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059643,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Akmolla",
     "wof:parent_id":85678925,
     "wof:placetype":"locality",

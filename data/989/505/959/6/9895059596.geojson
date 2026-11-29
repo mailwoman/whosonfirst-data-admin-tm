@@ -9,6 +9,18 @@
     "geom:bbox":"55.90528,39.89816,55.90528,39.89816",
     "geom:latitude":39.89816,
     "geom:longitude":55.90528,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Burgun",
+    "gn:country_code":"TM",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12226682,
+    "gn:latitude":39.89816,
+    "gn:longitude":55.90528,
+    "gn:modification_date":"2021-04-17",
+    "gn:name":"Burgun",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678923 (Balkan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12226682: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12226682"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059596,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Burgun",
     "wof:parent_id":85678923,
     "wof:placetype":"locality",

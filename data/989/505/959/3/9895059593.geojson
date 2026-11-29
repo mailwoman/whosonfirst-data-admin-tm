@@ -9,6 +9,18 @@
     "geom:bbox":"56.07843,39.90457,56.07843,39.90457",
     "geom:latitude":39.90457,
     "geom:longitude":56.07843,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Jemal",
+    "gn:country_code":"TM",
+    "gn:dem":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12226679,
+    "gn:latitude":39.90457,
+    "gn:longitude":56.07843,
+    "gn:modification_date":"2021-04-17",
+    "gn:name":"Jemal",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678923 (Balkan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12226679: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12226679"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059593,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Jemal",
     "wof:parent_id":85678923,
     "wof:placetype":"locality",

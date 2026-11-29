@@ -9,6 +9,18 @@
     "geom:bbox":"63.59911,39.20311,63.59911,39.20311",
     "geom:latitude":39.20311,
     "geom:longitude":63.59911,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Carmerde",
+    "gn:country_code":"TM",
+    "gn:dem":187,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233934,
+    "gn:latitude":39.20311,
+    "gn:longitude":63.59911,
+    "gn:modification_date":"2021-05-13",
+    "gn:name":"\u00c7armerde",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678937 (Chardzhou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233934: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233934"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059650,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"\u00c7armerde",
     "wof:parent_id":85678937,
     "wof:placetype":"locality",

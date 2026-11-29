@@ -9,7 +9,19 @@
     "geom:bbox":"60.43535,37.41207,60.43535,37.41207",
     "geom:latitude":37.41207,
     "geom:longitude":60.43535,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Bagtyyarlyk",
+    "gn:country_code":"TM",
+    "gn:dem":191,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13580010,
+    "gn:latitude":37.41207,
+    "gn:longitude":60.43535,
+    "gn:modification_date":"2026-03-01",
+    "gn:name":"Bagty\u00fdarlyk",
     "gn:population":9804,
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85678925 (Ahal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13580010: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13580010"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895059737,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Bagty\u00fdarlyk",
     "wof:parent_id":85678925,
     "wof:placetype":"locality",

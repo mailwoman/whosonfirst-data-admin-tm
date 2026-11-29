@@ -9,6 +9,18 @@
     "geom:bbox":"58.60531,37.99786,58.60531,37.99786",
     "geom:latitude":37.99786,
     "geom:longitude":58.60531,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Onaldy",
+    "gn:country_code":"TM",
+    "gn:dem":163,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":8999450,
+    "gn:latitude":37.99786,
+    "gn:longitude":58.60531,
+    "gn:modification_date":"2014-05-01",
+    "gn:name":"\u00d6\u0148aldy",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678925 (Ahal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8999450: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8999450"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059536,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"\u00d6\u0148aldy",
     "wof:parent_id":85678925,
     "wof:placetype":"locality",

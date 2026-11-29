@@ -9,6 +9,18 @@
     "geom:bbox":"64.12859,38.48504,64.12859,38.48504",
     "geom:latitude":38.48504,
     "geom:longitude":64.12859,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Haryn",
+    "gn:country_code":"TM",
+    "gn:dem":211,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233945,
+    "gn:latitude":38.48504,
+    "gn:longitude":64.12859,
+    "gn:modification_date":"2021-05-13",
+    "gn:name":"Haryn",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678937 (Chardzhou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233945: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233945"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059661,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Haryn",
     "wof:parent_id":85678937,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"63.3217,39.22224,63.3217,39.22224",
     "geom:latitude":39.22224,
     "geom:longitude":63.3217,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Nyyazow",
+    "gn:country_code":"TM",
+    "gn:dem":187,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233986,
+    "gn:latitude":39.22224,
+    "gn:longitude":63.3217,
+    "gn:modification_date":"2021-05-13",
+    "gn:name":"Ny\u00fdazow",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678937 (Chardzhou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233986: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233986"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059699,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Ny\u00fdazow",
     "wof:parent_id":85678937,
     "wof:placetype":"locality",

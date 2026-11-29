@@ -9,6 +9,18 @@
     "geom:bbox":"58.37484,38.08176,58.37484,38.08176",
     "geom:latitude":38.08176,
     "geom:longitude":58.37484,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Guelzada",
+    "gn:country_code":"TM",
+    "gn:dem":165,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13562178,
+    "gn:latitude":38.08176,
+    "gn:longitude":58.37484,
+    "gn:modification_date":"2026-01-07",
+    "gn:name":"G\u00fclzada",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678925 (Ahal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13562178: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13562178"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059719,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"G\u00fclzada",
     "wof:parent_id":85678925,
     "wof:placetype":"locality",

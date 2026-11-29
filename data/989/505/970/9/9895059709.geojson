@@ -9,6 +9,18 @@
     "geom:bbox":"55.88097,39.17906,55.88097,39.17906",
     "geom:latitude":39.17906,
     "geom:longitude":55.88097,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Galkynys",
+    "gn:country_code":"TM",
+    "gn:dem":103,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13545965,
+    "gn:latitude":39.17906,
+    "gn:longitude":55.88097,
+    "gn:modification_date":"2026-01-06",
+    "gn:name":"Galkyny\u015f",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678923 (Balkan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13545965: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13545965"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059709,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Galkyny\u015f",
     "wof:parent_id":85678923,
     "wof:placetype":"locality",

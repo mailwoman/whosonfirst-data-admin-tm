@@ -9,6 +9,18 @@
     "geom:bbox":"58.11003,39.29335,58.11003,39.29335",
     "geom:latitude":39.29335,
     "geom:longitude":58.11003,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Gatydueyp",
+    "gn:country_code":"TM",
+    "gn:dem":76,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12226669,
+    "gn:latitude":39.29335,
+    "gn:longitude":58.11003,
+    "gn:modification_date":"2021-04-17",
+    "gn:name":"Gatyd\u00fc\u00fdp",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678925 (Ahal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12226669: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12226669"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059583,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Gatyd\u00fc\u00fdp",
     "wof:parent_id":85678925,
     "wof:placetype":"locality",

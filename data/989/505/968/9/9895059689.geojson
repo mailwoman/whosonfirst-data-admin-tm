@@ -9,6 +9,18 @@
     "geom:bbox":"62.15853,35.90028,62.15853,35.90028",
     "geom:latitude":35.90028,
     "geom:longitude":62.15853,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Orazbaba",
+    "gn:country_code":"TM",
+    "gn:dem":506,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233973,
+    "gn:latitude":35.90028,
+    "gn:longitude":62.15853,
+    "gn:modification_date":"2021-05-13",
+    "gn:name":"Orazbaba",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678941 (Mary), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233973: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233973"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059689,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Orazbaba",
     "wof:parent_id":85678941,
     "wof:placetype":"locality",

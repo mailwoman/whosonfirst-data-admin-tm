@@ -9,6 +9,18 @@
     "geom:bbox":"63.96125,38.67557,63.96125,38.67557",
     "geom:latitude":38.67557,
     "geom:longitude":63.96125,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Tazeoba",
+    "gn:country_code":"TM",
+    "gn:dem":203,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233942,
+    "gn:latitude":38.67557,
+    "gn:longitude":63.96125,
+    "gn:modification_date":"2021-05-13",
+    "gn:name":"T\u00e4zeoba",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678937 (Chardzhou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233942: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233942"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059658,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"T\u00e4zeoba",
     "wof:parent_id":85678937,
     "wof:placetype":"locality",

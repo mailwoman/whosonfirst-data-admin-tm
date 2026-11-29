@@ -9,6 +9,18 @@
     "geom:bbox":"59.39156,41.99721,59.39156,41.99721",
     "geom:latitude":41.99721,
     "geom:longitude":59.39156,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Orazgeldi AErsaryyew",
+    "gn:country_code":"TM",
+    "gn:dem":72,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13562371,
+    "gn:latitude":41.99721,
+    "gn:longitude":59.39156,
+    "gn:modification_date":"2026-01-12",
+    "gn:name":"Orazgeldi \u00c4rsary\u00fdew",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678931 (Tashauz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13562371: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13562371"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059729,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Orazgeldi \u00c4rsary\u00fdew",
     "wof:parent_id":85678931,
     "wof:placetype":"locality",

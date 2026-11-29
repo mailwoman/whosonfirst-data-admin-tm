@@ -9,6 +9,18 @@
     "geom:bbox":"59.43549,38.7689,59.43549,38.7689",
     "geom:latitude":38.7689,
     "geom:longitude":59.43549,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Kumeli",
+    "gn:country_code":"TM",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233983,
+    "gn:latitude":38.7689,
+    "gn:longitude":59.43549,
+    "gn:modification_date":"2021-05-13",
+    "gn:name":"K\u00fcmeli",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678925 (Ahal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233983: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233983"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059697,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"K\u00fcmeli",
     "wof:parent_id":85678925,
     "wof:placetype":"locality",

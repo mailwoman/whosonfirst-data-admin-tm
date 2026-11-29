@@ -9,6 +9,18 @@
     "geom:bbox":"59.52067,41.96587,59.52067,41.96587",
     "geom:latitude":41.96587,
     "geom:longitude":59.52067,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Garaja",
+    "gn:country_code":"TM",
+    "gn:dem":77,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233788,
+    "gn:latitude":41.96587,
+    "gn:longitude":59.52067,
+    "gn:modification_date":"2021-05-13",
+    "gn:name":"Garaja",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678931 (Tashauz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233788: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233788"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059627,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Garaja",
     "wof:parent_id":85678931,
     "wof:placetype":"locality",

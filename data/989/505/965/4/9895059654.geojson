@@ -9,6 +9,18 @@
     "geom:bbox":"60.30459,38.0714,60.30459,38.0714",
     "geom:latitude":38.0714,
     "geom:longitude":60.30459,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Getin",
+    "gn:country_code":"TM",
+    "gn:dem":144,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233938,
+    "gn:latitude":38.0714,
+    "gn:longitude":60.30459,
+    "gn:modification_date":"2021-05-13",
+    "gn:name":"Getin",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678925 (Ahal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233938: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233938"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059654,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Getin",
     "wof:parent_id":85678925,
     "wof:placetype":"locality",

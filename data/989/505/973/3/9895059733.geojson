@@ -9,6 +9,18 @@
     "geom:bbox":"55.70969,39.21215,55.70969,39.21215",
     "geom:latitude":39.21215,
     "geom:longitude":55.70969,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Uzynsuw bekedi",
+    "gn:country_code":"TM",
+    "gn:dem":92,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13562564,
+    "gn:latitude":39.21215,
+    "gn:longitude":55.70969,
+    "gn:modification_date":"2026-01-19",
+    "gn:name":"Uzynsuw bekedi",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678923 (Balkan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13562564: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13562564"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059733,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"Uzynsuw bekedi",
     "wof:parent_id":85678923,
     "wof:placetype":"locality",

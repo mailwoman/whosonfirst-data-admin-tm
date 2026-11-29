@@ -9,6 +9,18 @@
     "geom:bbox":"61.35979,35.99188,61.35979,35.99188",
     "geom:latitude":35.99188,
     "geom:longitude":61.35979,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Kariz",
+    "gn:country_code":"TM",
+    "gn:dem":424,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233969,
+    "gn:latitude":35.99188,
+    "gn:longitude":61.35979,
+    "gn:modification_date":"2021-05-13",
+    "gn:name":"K\u00e4riz",
+    "gn:timezone":"Asia/Ashgabat",
     "iso:country":"TM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678925 (Ahal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233969: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233969"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059685,
-    "wof:lastmodified":1795735068,
+    "wof:lastmodified":1795933185,
     "wof:name":"K\u00e4riz",
     "wof:parent_id":85678925,
     "wof:placetype":"locality",
